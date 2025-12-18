@@ -1,0 +1,18 @@
+# Go build
+/bin/
+/tmp/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go modules
+/vendor/
+
+# Env files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
